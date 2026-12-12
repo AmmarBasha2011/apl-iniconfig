@@ -1,0 +1,20 @@
+{
+  "name": "iniconfig",
+  "package": "iniconfig",
+  "version": "1.0.0",
+  "title": "مكتبة iniconfig للغة APL",
+  "description": "مكتبة iniconfig للغة APL. كلمات عربية للغة APL تلف حزمة iniconfig.",
+  "entry": "iniconfig_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "iniconfig"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "iniconfig"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-iniconfig"
+}
